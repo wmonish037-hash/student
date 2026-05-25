@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   background: url("download.png") no-repeat center center/cover;
+   background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.form-box,
+.details-box {
+  background: rgb(40, 195, 234);
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 0 20px rgba(16, 4, 238, 0.2);
+}
+
+.form-box h1,
+.details-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #12013e;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #1e3c72;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2a5298;
+}
+
+#message {
+  text-align: center;
+  margin-top: 10px;
+  color: red;
+}
+
+.student-card {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.student-card h3 {
+  color: #eb5c04;
+  margin-bottom: 8px;
+}
+
+.student-card p {
+  margin-bottom: 5px;
+}
+
+@media(max-width: 800px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
